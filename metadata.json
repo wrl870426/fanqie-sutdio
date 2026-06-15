@@ -1,0 +1,8 @@
+{
+  "name": "番茄短故事多账号自动发布系统",
+  "description": "面向番茄小说平台的多账号批量自动化写作、排期发布、Cookie 登录管理与收益流量数据监测控台。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
